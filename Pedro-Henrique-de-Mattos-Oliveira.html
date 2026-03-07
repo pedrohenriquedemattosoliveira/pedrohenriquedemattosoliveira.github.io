@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ 
+</head>
+<body>
+    <style>
+        body {background: #49394f;
+    text-align: center;
+
+}
+
+h2{
+    font-size: 30px;
+    border-radius: 15px;
+    text-orientation: inherit;
+    color: bisque;
+    text-align: center;
+}
+
+input{    
+    font-size: 30px;
+    border-radius: 15px;
+    text-orientation: inherit;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    background: bisque;
+    
+}
+
+h1{
+        font-size: 50px;
+    border-radius: 15px;
+    text-orientation: inherit;
+    color: bisque;
+    text-align: center;
+
+}
+button{
+    border-radius:20px ;
+    padding: 15px;
+    color: rgb(0, 0, 0);
+    background:bisque;
+    border-top: 60px;
+    
+}
+    </style>
+    <script> function media(){
+    var nota1 = parseFloat(document.getElementById("nota1" ) .value);
+    var nota2 = parseFloat(document.getElementById("nota2" ) .value);
+    var media = (nota1+nota2)/2;
+
+    if(media >=7){
+        alert("Sua nota é " + media);
+        alert("Parabens voce esta aprovado")
+        
+    }
+    else{
+        alert("Sua nota é " + media);
+        alert("voce esta reprovado")
+    }
+} 
+</script>
+    <h2>Media JavaScript</h2>
+    <h1>Primeira nota </h1> <input id="nota1" type="number"> </br>     
+    <h1>Segunda Nota</h1><input id="nota2" type="number"> </br>
+    <br><br><br><button onclick="media()" type="number">Calcular Media</button>
+
+    
+
+
+    
+</body>
+</html>
