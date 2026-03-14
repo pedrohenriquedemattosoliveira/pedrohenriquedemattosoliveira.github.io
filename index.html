@@ -1,77 +1,203 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
- 
+    <title>Calculadora de IMC</title>
 </head>
 <body>
-    <style>
-        body {background: #49394f;
-    text-align: center;
-
-}
-
-h2{
-    font-size: 30px;
-    border-radius: 15px;
-    text-orientation: inherit;
-    color: bisque;
-    text-align: center;
-}
-
-input{    
-    font-size: 30px;
-    border-radius: 15px;
-    text-orientation: inherit;
-    color: rgb(0, 0, 0);
-    text-align: center;
-    background: bisque;
-    
-}
-
-h1{
-        font-size: 50px;
-    border-radius: 15px;
-    text-orientation: inherit;
-    color: bisque;
-    text-align: center;
-
-}
-button{
-    border-radius:20px ;
-    padding: 15px;
-    color: rgb(0, 0, 0);
-    background:bisque;
-    border-top: 60px;
-    
-}
-    </style>
-    <script> function media(){
-    var nota1 = parseFloat(document.getElementById("nota1" ) .value);
-    var nota2 = parseFloat(document.getElementById("nota2" ) .value);
-    var media = (nota1+nota2)/2;
-
-    if(media >=7){
-        alert("Sua nota é " + media);
-        alert("Parabens voce esta aprovado")
+    <div class="container">
+        <h1>Calculadora de IMC</h1>
+        <p>Calcule seu Índice de Massa Corporal (IMC)</p>
         
-    }
-    else{
-        alert("Sua nota é " + media);
-        alert("voce esta reprovado")
-    }
-} 
-</script>
-    <h2>Media JavaScript</h2>
-    <h1>Primeira nota </h1> <input id="nota1" type="number"> </br>     
-    <h1>Segunda Nota</h1><input id="nota2" type="number"> </br>
-    <br><br><br><button onclick="media()" type="number">Calcular Media</button>
+        <form id="imcForm">
+            <div class="input-group">
+                <label for="peso">Peso (kg):</label>
+                <input type="number" id="peso" step="0.01" min="0" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="altura">Altura (m):</label>
+                <input type="number" id="altura" step="0.01" min="0" required>
+            </div>
+            
+            <button type="submit">Calcular IMC</button>
+        </form>
+        
+        <div id="resultado" class="resultado hidden">
+            <h2>Seu IMC: <span id="imcValor"></span></h2>
+            <p id="imcClassificacao"></p>
+        </div>
+    </div>
 
-    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
 
-    
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 2.2em;
+        }
+
+        p {
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .input-group {
+            margin-bottom: 25px;
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #555;
+            font-weight: 500;
+        }
+
+        input {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e1e5e9;
+            border-radius: 12px;
+            font-size: 16px;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        button {
+            width: 100%;
+            padding: 18px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        .resultado {
+            margin-top: 30px;
+            padding: 25px;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            border-radius: 15px;
+            color: white;
+        }
+
+        .resultado h2 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .resultado #imcValor {
+            color: #fff;
+            font-weight: bold;
+        }
+
+        .resultado p {
+            font-size: 1.2em;
+            margin-bottom: 0;
+            color: rgba(255,255,255,0.9);
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 25px;
+                margin: 10px;
+            }
+            
+            h1 {
+                font-size: 1.8em;
+            }
+        }
+    </style>
+
+    <script>
+        document.getElementById('imcForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const peso = parseFloat(document.getElementById('peso').value);
+            const altura = parseFloat(document.getElementById('altura').value);
+            
+            if (isNaN(peso) || isNaN(altura) || peso <= 0 || altura <= 0) {
+                alert('Por favor, insira valores válidos para peso e altura.');
+                return;
+            }
+            
+            const imc = peso / (altura * altura);
+            const imcValor = imc.toFixed(2);
+            
+            let classificacao = '';
+            let cor = '';
+            
+            if (imc < 18.5) {
+                classificacao = 'Abaixo do peso';
+                cor = '#3498db';
+            } else if (imc < 25) {
+                classificacao = 'Peso normal';
+                cor = '#27ae60';
+            } else if (imc < 30) {
+                classificacao = 'Sobrepeso';
+                cor = '#f39c12';
+            } else if (imc < 35) {
+                classificacao = 'Obesidade grau I';
+                cor = '#e67e22';
+            } else if (imc < 40) {
+                classificacao = 'Obesidade grau II';
+                cor = '#e74c3c';
+            } else {
+                classificacao = 'Obesidade grau III';
+                cor = '#c0392b';
+            }
+            
+            document.getElementById('imcValor').textContent = imcValor;
+            document.getElementById('imcClassificacao').textContent = classificacao;
+            document.getElementById('imcClassificacao').style.color = cor;
+            
+            document.getElementById('resultado').classList.remove('hidden');
+            document.getElementById('resultado').scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
 </body>
 </html>
