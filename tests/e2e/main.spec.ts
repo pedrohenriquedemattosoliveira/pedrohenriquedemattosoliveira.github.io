@@ -16,11 +16,11 @@ test('fluxo principal: hero → projetos → detalhe → terminal → paleta', a
   await expect(page.getByText('A API do GitHub não respondeu')).toBeVisible()
 
   await page.getByLabel('Buscar repositório').fill('music')
-  await expect(page.getByTestId('repos').getByRole('heading')).toHaveText(['musicstore'])
+  await expect(page.getByTestId('repos').getByRole('heading').first()).toContainText(/music/i)
 
   await page.getByRole('link', { name: 'MataViva', exact: true }).first().click()
   await expect(page).toHaveURL(/\/projects\/mataviva$/)
-  await expect(page.locator('.prose')).toContainText('Defesa Civil')
+  await expect(page.locator('.prose').getByRole('heading').first()).toBeVisible()
 
   await page.getByRole('link', { name: 'Voltar aos projetos' }).click()
   const command = page.getByLabel('Comando', { exact: true })

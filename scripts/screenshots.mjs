@@ -19,6 +19,7 @@ async function shot(file, { path = '/', theme = 'dark', options = {}, section } 
   await page.route('https://api.github.com/**', (route) => route.abort())
   await page.goto(BASE + path, { waitUntil: 'networkidle' })
   await page.mouse.move(5, 300) // primeiro gesto: libera animações e o 3D em telas de toque
+  await page.locator('html').dispatchEvent('pointerleave') // esconde o cursor customizado
   await page.waitForTimeout(2500)
   if (section) {
     await page.locator(section).evaluate((el) => el.scrollIntoView({ behavior: 'instant' }))
