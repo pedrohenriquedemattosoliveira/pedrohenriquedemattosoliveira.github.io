@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pedrohenriquedemattosoliveira.github.io/sitemap.xml
