@@ -44,8 +44,7 @@ _Settings → Secrets and variables → Actions → Variables_.
 
 ## Deploy no GitHub Pages
 
-> **Atenção:** o repositório `pedrohenriquedemattosoliveira.github.io` hoje publica uma calculadora de
-> IMC. Enviar este projeto para lá substitui aquele site; guarde-o antes, se quiser mantê-lo.
+> A calculadora de IMC que este repositório publicava está no branch `backup-calculadora-imc`.
 
 1. No repositório, em _Settings → Pages → Source_, escolha **GitHub Actions**.
 2. Envie a branch `main`. O workflow testa, gera e publica; também roda uma vez por dia para
