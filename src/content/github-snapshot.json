@@ -1,0 +1,2611 @@
+{
+ "fetchedAt": "2026-12-14T21:16:18.409Z",
+ "user": {
+  "login": "pedrohenriquedemattosoliveira",
+  "url": "https://github.com/pedrohenriquedemattosoliveira",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/72557913?v=4",
+  "createdAt": "2020-10-08T12:40:41Z",
+  "publicRepos": 45
+ },
+ "repos": [
+  {
+   "name": "MataViva",
+   "description": null,
+   "language": "Python",
+   "languages": {
+    "Python": 93989,
+    "JavaScript": 55377,
+    "CSS": 3827,
+    "Kotlin": 3710,
+    "HTML": 800,
+    "Dockerfile": 369
+   },
+   "fork": false,
+   "stars": 1,
+   "size": 1685,
+   "createdAt": "2026-11-28T01:40:03Z",
+   "pushedAt": "2026-11-29T13:40:40Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/MataViva",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "baratexBackend",
+   "description": null,
+   "language": "PHP",
+   "languages": {
+    "PHP": 173449,
+    "Dockerfile": 1491,
+    "Blade": 677,
+    "JavaScript": 635,
+    "Shell": 623,
+    "CSS": 339
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 129,
+   "createdAt": "2026-11-16T21:08:25Z",
+   "pushedAt": "2026-11-17T23:39:52Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/baratexBackend",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "frontBaratex",
+   "description": null,
+   "language": "TypeScript",
+   "languages": {
+    "TypeScript": 171152,
+    "JavaScript": 4830,
+    "CSS": 429
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 1601,
+   "createdAt": "2026-11-11T22:21:25Z",
+   "pushedAt": "2026-11-17T23:34:38Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/frontBaratex",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "baratexBack",
+   "description": null,
+   "language": "Java",
+   "languages": {
+    "Java": 90649
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 41,
+   "createdAt": "2026-11-11T22:53:13Z",
+   "pushedAt": "2026-11-11T22:57:49Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/baratexBack",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "musicstore",
+   "description": null,
+   "language": "HTML",
+   "languages": {
+    "HTML": 74037,
+    "PHP": 30877,
+    "Procfile": 56
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 44,
+   "createdAt": "2026-04-10T20:17:03Z",
+   "pushedAt": "2026-04-11T05:19:38Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/musicstore",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "ProjetoCrudMusicStore",
+   "description": null,
+   "language": null,
+   "languages": {},
+   "fork": false,
+   "stars": 0,
+   "size": 0,
+   "createdAt": "2026-04-10T20:16:11Z",
+   "pushedAt": "2026-04-10T20:16:12Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/ProjetoCrudMusicStore",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "sitelayoutgridcss",
+   "description": null,
+   "language": "CSS",
+   "languages": {
+    "CSS": 3514,
+    "HTML": 1400
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 2029,
+   "createdAt": "2026-03-28T19:15:24Z",
+   "pushedAt": "2026-03-28T19:19:32Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/sitelayoutgridcss",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "css_semiramis",
+   "description": null,
+   "language": "HTML",
+   "languages": {
+    "HTML": 3363,
+    "CSS": 585
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 2,
+   "createdAt": "2026-03-14T19:22:57Z",
+   "pushedAt": "2026-03-14T19:23:17Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/css_semiramis",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "pedrohenriquedemattosoliveira.github.io",
+   "description": null,
+   "language": "HTML",
+   "languages": {
+    "HTML": 6014
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 468875,
+   "createdAt": "2025-03-09T15:11:52Z",
+   "pushedAt": "2026-03-14T17:09:39Z",
+   "homepage": null,
+   "hasPages": true,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/pedrohenriquedemattosoliveira.github.io",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "aula0303",
+   "description": null,
+   "language": "HTML",
+   "languages": {
+    "HTML": 630
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 3,
+   "createdAt": "2026-03-03T22:38:49Z",
+   "pushedAt": "2026-03-04T00:18:39Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/aula0303",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "Flashcardstcc",
+   "description": null,
+   "language": "PHP",
+   "languages": {
+    "PHP": 210503,
+    "CSS": 5407
+   },
+   "fork": false,
+   "stars": 1,
+   "size": 349,
+   "createdAt": "2025-04-04T00:55:52Z",
+   "pushedAt": "2026-03-03T22:33:11Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/Flashcardstcc",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "PythonProfessorIchiro",
+   "description": null,
+   "language": "Python",
+   "languages": {},
+   "fork": false,
+   "stars": 0,
+   "size": 0,
+   "createdAt": "2026-02-23T18:00:09Z",
+   "pushedAt": "2026-02-23T18:01:23Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/PythonProfessorIchiro",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "Estacionamento-React",
+   "description": "Sistema de estacionamento usando react, node.js e python",
+   "language": "JavaScript",
+   "languages": {
+    "JavaScript": 10729,
+    "Python": 6995,
+    "CSS": 857,
+    "HTML": 357
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 43,
+   "createdAt": "2026-01-17T19:20:23Z",
+   "pushedAt": "2026-01-17T19:32:26Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/Estacionamento-React",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "saladeleituradigital",
+   "description": null,
+   "language": "PHP",
+   "languages": {
+    "PHP": 30036,
+    "Hack": 4629
+   },
+   "fork": false,
+   "stars": 1,
+   "size": 10,
+   "createdAt": "2025-08-13T23:26:38Z",
+   "pushedAt": "2025-08-13T23:29:26Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/saladeleituradigital",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "calculadoraManu",
+   "description": null,
+   "language": "Portugol",
+   "languages": {
+    "Portugol": 3015,
+    "HTML": 2362,
+    "JavaScript": 740
+   },
+   "fork": false,
+   "stars": 1,
+   "size": 5,
+   "createdAt": "2025-08-05T01:02:21Z",
+   "pushedAt": "2025-08-05T01:03:14Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/calculadoraManu",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "bancodados",
+   "description": null,
+   "language": "Mermaid",
+   "languages": {
+    "Mermaid": 4198
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 2,
+   "createdAt": "2025-06-05T00:42:04Z",
+   "pushedAt": "2025-06-05T00:42:30Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/bancodados",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "jogogodot",
+   "description": null,
+   "language": null,
+   "languages": {},
+   "fork": false,
+   "stars": 0,
+   "size": 0,
+   "createdAt": "2025-05-23T14:48:29Z",
+   "pushedAt": "2025-05-23T14:48:30Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/jogogodot",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "AtividadePam2",
+   "description": null,
+   "language": null,
+   "languages": {},
+   "fork": false,
+   "stars": 0,
+   "size": 101,
+   "createdAt": "2025-05-22T01:23:06Z",
+   "pushedAt": "2025-05-22T01:26:39Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/AtividadePam2",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "apirestfulnodejs",
+   "description": null,
+   "language": "JavaScript",
+   "languages": {
+    "JavaScript": 1636
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 3321,
+   "createdAt": "2025-05-12T05:05:47Z",
+   "pushedAt": "2025-05-19T23:14:59Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/apirestfulnodejs",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "hydra-themes",
+   "description": "Community Custom Themes for Hydra Launcher",
+   "language": null,
+   "languages": {},
+   "fork": true,
+   "stars": 0,
+   "size": 464781,
+   "createdAt": "2025-05-18T20:18:40Z",
+   "pushedAt": "2025-05-18T03:26:02Z",
+   "homepage": "https://hydrathemes.shop",
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/hydra-themes",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "aeroporto",
+   "description": null,
+   "language": null,
+   "languages": {},
+   "fork": false,
+   "stars": 0,
+   "size": 526,
+   "createdAt": "2025-05-09T02:37:48Z",
+   "pushedAt": "2025-05-09T02:38:16Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/aeroporto",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "carbonmail",
+   "description": null,
+   "language": null,
+   "languages": {},
+   "fork": false,
+   "stars": 0,
+   "size": 2,
+   "createdAt": "2021-05-08T00:16:36Z",
+   "pushedAt": "2025-04-09T18:16:18Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/carbonmail",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "apinodejs",
+   "description": null,
+   "language": null,
+   "languages": {},
+   "fork": false,
+   "stars": 0,
+   "size": 1065,
+   "createdAt": "2025-03-31T23:30:01Z",
+   "pushedAt": "2025-03-31T23:31:49Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/apinodejs",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "upimagens",
+   "description": null,
+   "language": "PHP",
+   "languages": {
+    "PHP": 19120,
+    "CSS": 8244
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 890,
+   "createdAt": "2025-03-28T01:04:53Z",
+   "pushedAt": "2025-03-28T01:05:43Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/upimagens",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "uploadimagens",
+   "description": null,
+   "language": null,
+   "languages": {},
+   "fork": false,
+   "stars": 0,
+   "size": 0,
+   "createdAt": "2025-03-28T01:04:26Z",
+   "pushedAt": "2025-03-28T01:04:26Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/uploadimagens",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "AULA24-03DS",
+   "description": null,
+   "language": null,
+   "languages": {},
+   "fork": false,
+   "stars": 0,
+   "size": 1098,
+   "createdAt": "2025-03-24T23:39:24Z",
+   "pushedAt": "2025-03-24T23:40:05Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/AULA24-03DS",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "estacionamentojava",
+   "description": null,
+   "language": "Java",
+   "languages": {
+    "Java": 33036
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 2463,
+   "createdAt": "2025-03-24T22:42:06Z",
+   "pushedAt": "2025-03-24T22:43:46Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/estacionamentojava",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "loginpw3",
+   "description": null,
+   "language": "PHP",
+   "languages": {
+    "PHP": 12889,
+    "CSS": 6035,
+    "Hack": 850
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 15,
+   "createdAt": "2025-03-14T01:24:05Z",
+   "pushedAt": "2025-03-21T00:42:32Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/loginpw3",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "loginpw3-2",
+   "description": null,
+   "language": null,
+   "languages": {},
+   "fork": false,
+   "stars": 0,
+   "size": 0,
+   "createdAt": "2025-03-20T23:29:43Z",
+   "pushedAt": "2025-03-20T23:29:43Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/loginpw3-2",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "eletiva",
+   "description": null,
+   "language": "PHP",
+   "languages": {
+    "PHP": 8036,
+    "CSS": 6385,
+    "Hack": 4324
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 171,
+   "createdAt": "2025-03-14T14:29:16Z",
+   "pushedAt": "2025-03-14T14:29:57Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/eletiva",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "TCC",
+   "description": null,
+   "language": null,
+   "languages": {},
+   "fork": false,
+   "stars": 0,
+   "size": 0,
+   "createdAt": "2025-03-11T23:25:09Z",
+   "pushedAt": "2025-03-11T23:25:10Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/TCC",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "site3cVM",
+   "description": null,
+   "language": "HTML",
+   "languages": {
+    "HTML": 15880
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 6,
+   "createdAt": "2025-03-06T14:49:37Z",
+   "pushedAt": "2025-03-06T14:50:50Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/site3cVM",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "Login-Pw3",
+   "description": null,
+   "language": "PHP",
+   "languages": {
+    "PHP": 2601,
+    "CSS": 2296,
+    "Hack": 866
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 5,
+   "createdAt": "2025-02-28T01:21:39Z",
+   "pushedAt": "2025-02-28T01:22:01Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/Login-Pw3",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "login",
+   "description": null,
+   "language": "PHP",
+   "languages": {
+    "PHP": 1272
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 3,
+   "createdAt": "2025-02-07T01:05:28Z",
+   "pushedAt": "2025-02-07T01:06:08Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/login",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "projeto-zeca-styles-PW2",
+   "description": "projeto de pre tcc",
+   "language": "CSS",
+   "languages": {
+    "CSS": 28758,
+    "PHP": 26141,
+    "HTML": 25703,
+    "JavaScript": 15720
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 85,
+   "createdAt": "2024-11-19T22:19:49Z",
+   "pushedAt": "2024-12-10T00:09:54Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/projeto-zeca-styles-PW2",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "Tela-login-zeca",
+   "description": "tela de login para o site zeca style's",
+   "language": "HTML",
+   "languages": {
+    "HTML": 5384,
+    "CSS": 4801,
+    "JavaScript": 657
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 5,
+   "createdAt": "2024-11-14T01:17:29Z",
+   "pushedAt": "2024-11-14T01:17:55Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/Tela-login-zeca",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "ModularMedia",
+   "description": "Aplicativo contador de media",
+   "language": "Java",
+   "languages": {
+    "Java": 2752
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 101,
+   "createdAt": "2024-11-08T23:01:02Z",
+   "pushedAt": "2024-11-09T01:28:24Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/ModularMedia",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "banco-de-dados-scripts",
+   "description": "scripts referente a aula de banco (DDL, DML e DQL)",
+   "language": null,
+   "languages": {},
+   "fork": false,
+   "stars": 0,
+   "size": 0,
+   "createdAt": "2024-11-07T22:55:12Z",
+   "pushedAt": "2024-11-07T22:55:12Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/banco-de-dados-scripts",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "InnerJoin",
+   "description": "Inner Join etec uirapuru",
+   "language": null,
+   "languages": {},
+   "fork": false,
+   "stars": 0,
+   "size": 6,
+   "createdAt": "2024-10-03T23:00:28Z",
+   "pushedAt": "2024-10-03T23:00:46Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/InnerJoin",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "A.F.F.R",
+   "description": "Projeto de TCC para o Centro Paula Souza, onde o objetivo é implementar um sistema de reconhecimento facial e de impressões digitais",
+   "language": null,
+   "languages": {},
+   "fork": false,
+   "stars": 0,
+   "size": 0,
+   "createdAt": "2024-08-16T00:37:50Z",
+   "pushedAt": "2024-08-16T00:37:51Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/A.F.F.R",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "A.F.F.",
+   "description": "Projeto de TCC para o centro ",
+   "language": null,
+   "languages": {},
+   "fork": false,
+   "stars": 0,
+   "size": 0,
+   "createdAt": "2024-08-16T00:35:13Z",
+   "pushedAt": "2024-08-16T00:35:13Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/A.F.F.",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "Trabalho-para-entregar",
+   "description": null,
+   "language": null,
+   "languages": {},
+   "fork": false,
+   "stars": 0,
+   "size": 0,
+   "createdAt": "2024-06-20T22:44:59Z",
+   "pushedAt": "2024-06-20T22:44:59Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/Trabalho-para-entregar",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "Projeto-PW1-1",
+   "description": null,
+   "language": "HTML",
+   "languages": {
+    "HTML": 13707,
+    "CSS": 7932,
+    "JavaScript": 146
+   },
+   "fork": false,
+   "stars": 0,
+   "size": 2145,
+   "createdAt": "2024-06-20T22:23:55Z",
+   "pushedAt": "2024-06-20T22:36:18Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/Projeto-PW1-1",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "Projeto-PW1-2",
+   "description": null,
+   "language": null,
+   "languages": {},
+   "fork": false,
+   "stars": 0,
+   "size": 0,
+   "createdAt": "2024-06-20T22:30:25Z",
+   "pushedAt": "2024-06-20T22:30:25Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/Projeto-PW1-2",
+   "defaultBranch": "main"
+  },
+  {
+   "name": "Site",
+   "description": null,
+   "language": "HTML",
+   "languages": {},
+   "fork": false,
+   "stars": 0,
+   "size": 0,
+   "createdAt": "2021-04-22T22:18:21Z",
+   "pushedAt": "2021-04-22T22:19:27Z",
+   "homepage": null,
+   "hasPages": false,
+   "url": "https://github.com/pedrohenriquedemattosoliveira/Site",
+   "defaultBranch": "main"
+  }
+ ],
+ "contributions": {
+  "total": 75,
+  "days": [
+   {
+    "date": "2025-12-14",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2025-12-15",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2025-12-16",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2025-12-17",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2025-12-18",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2025-12-19",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2025-12-20",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2025-12-21",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2025-12-22",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2025-12-23",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2025-12-24",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2025-12-25",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2025-12-26",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2025-12-27",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2025-12-28",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2025-12-29",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2025-12-30",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2025-12-31",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-01",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-02",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-03",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-04",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-05",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-06",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-07",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-08",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-09",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-10",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-11",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-12",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-13",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-14",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-15",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-16",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-17",
+    "level": 1,
+    "count": 3
+   },
+   {
+    "date": "2026-01-18",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-19",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-20",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-21",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-22",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-23",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-24",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-25",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-26",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-27",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-28",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-29",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-30",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-01-31",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-01",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-02",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-03",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-04",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-05",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-06",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-07",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-08",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-09",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-10",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-11",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-12",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-13",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-14",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-15",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-16",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-17",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-18",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-19",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-20",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-21",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-22",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-23",
+    "level": 1,
+    "count": 2
+   },
+   {
+    "date": "2026-02-24",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-25",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-26",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-27",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-02-28",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-01",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-02",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-03",
+    "level": 3,
+    "count": 9
+   },
+   {
+    "date": "2026-03-04",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-05",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-06",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-07",
+    "level": 2,
+    "count": 7
+   },
+   {
+    "date": "2026-03-08",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-09",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-10",
+    "level": 2,
+    "count": 4
+   },
+   {
+    "date": "2026-03-11",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-12",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-13",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-14",
+    "level": 1,
+    "count": 3
+   },
+   {
+    "date": "2026-03-15",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-16",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-17",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-18",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-19",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-20",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-21",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-22",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-23",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-24",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-25",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-26",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-27",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-28",
+    "level": 2,
+    "count": 4
+   },
+   {
+    "date": "2026-03-29",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-30",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-03-31",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-01",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-02",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-03",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-04",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-05",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-06",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-07",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-08",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-09",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-10",
+    "level": 4,
+    "count": 14
+   },
+   {
+    "date": "2026-04-11",
+    "level": 1,
+    "count": 1
+   },
+   {
+    "date": "2026-04-12",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-13",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-14",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-15",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-16",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-17",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-18",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-19",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-20",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-21",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-22",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-23",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-24",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-25",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-26",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-27",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-28",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-29",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-04-30",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-01",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-02",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-03",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-04",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-05",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-06",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-07",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-08",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-09",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-10",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-11",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-12",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-13",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-14",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-15",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-16",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-17",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-18",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-19",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-20",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-21",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-22",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-23",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-24",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-25",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-26",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-27",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-28",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-29",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-30",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-05-31",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-01",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-02",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-03",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-04",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-05",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-06",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-07",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-08",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-09",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-10",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-11",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-12",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-13",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-14",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-15",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-16",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-17",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-18",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-19",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-20",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-21",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-22",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-23",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-24",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-25",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-26",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-27",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-28",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-29",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-06-30",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-01",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-02",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-03",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-04",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-05",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-06",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-07",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-08",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-09",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-10",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-11",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-12",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-13",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-14",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-15",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-16",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-17",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-18",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-19",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-20",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-21",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-22",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-23",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-24",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-25",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-26",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-27",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-28",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-29",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-30",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-07-31",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-01",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-02",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-03",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-04",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-05",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-06",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-07",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-08",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-09",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-10",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-11",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-12",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-13",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-14",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-15",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-16",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-17",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-18",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-19",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-20",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-21",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-22",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-23",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-24",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-25",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-26",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-27",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-28",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-29",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-30",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-08-31",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-01",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-02",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-03",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-04",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-05",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-06",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-07",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-08",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-09",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-10",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-11",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-12",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-13",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-14",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-15",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-16",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-17",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-18",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-19",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-20",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-21",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-22",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-23",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-24",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-25",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-26",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-27",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-28",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-29",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-09-30",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-01",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-02",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-03",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-04",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-05",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-06",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-07",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-08",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-09",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-10",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-11",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-12",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-13",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-14",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-15",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-16",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-17",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-18",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-19",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-20",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-21",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-22",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-23",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-24",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-25",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-26",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-27",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-28",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-29",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-30",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-10-31",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-01",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-02",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-03",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-04",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-05",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-06",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-07",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-08",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-09",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-10",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-11",
+    "level": 3,
+    "count": 8
+   },
+   {
+    "date": "2026-11-12",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-13",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-14",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-15",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-16",
+    "level": 1,
+    "count": 3
+   },
+   {
+    "date": "2026-11-17",
+    "level": 2,
+    "count": 5
+   },
+   {
+    "date": "2026-11-18",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-19",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-20",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-21",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-22",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-23",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-24",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-25",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-26",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-27",
+    "level": 1,
+    "count": 2
+   },
+   {
+    "date": "2026-11-28",
+    "level": 3,
+    "count": 10
+   },
+   {
+    "date": "2026-11-29",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-11-30",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-12-01",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-12-02",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-12-03",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-12-04",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-12-05",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-12-06",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-12-07",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-12-08",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-12-09",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-12-10",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-12-11",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-12-12",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-12-13",
+    "level": 0,
+    "count": 0
+   },
+   {
+    "date": "2026-12-14",
+    "level": 0,
+    "count": 0
+   }
+  ]
+ }
+}
